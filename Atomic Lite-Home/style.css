@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #4899e9;
+  color:  #e53428;
+}
+.navbar {
+  background-color: #1484c1;
+  color: #140707;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  background-color: #abcc27;
+  color: #1f0f0f;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f5f0f0;
+  margin: 0 15px;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: #ded8d8;
+}
+
+.search-icon {
+  font-size: 16px;
+  cursor: pointer;
+}
+.main-box {
+  width: 85%;
+  margin: 20px auto;
+}
+.hero {
+  background-color: #e7ebef;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 15px;
+  color: #d9dde2;
+  max-width: 550px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.stats-section {
+  background-color: #090a0c;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 50px 40px;
+  gap: 30px;
+}
+
+.stats-title {
+  flex: 1;
+}
+
+.stats-title h2 {
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.stat-item {
+  flex: 1;
+}
+
+.stat-item h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.stat-item h3 span {
+  font-size: 12px;
+  color: #b8c0cc;
+  font-weight: normal;
+}
+
+.stat-item p {
+  font-size: 13px;
+  color: #c5ccd6;
+  line-height: 1.5;
+}
