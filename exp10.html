@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase Navbar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .links a, .buttons a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+        }
+
+        #menu {
+            display: none;
+        }
+
+        .icon {
+            display: none;
+            font-size: 25px;
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .icon {
+                display: block;
+                cursor: pointer;
+            }
+
+            .links {
+                display: none;
+                width: 100%;
+                text-align: center;
+            }
+
+            #menu:checked ~ .links {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .buttons {
+                display: flex;
+            }
+        }
+
+        footer {
+            border: 2px solid black;
+            text-align: center;
+            padding: 10px;
+            margin: 30px 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <h2>ShopEase</h2>
+
+        <input type="checkbox" id="menu">
+        <label for="menu" class="icon">☰</label>
+
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="buttons">
+            <a href="#">Cart</a>
+            <a href="#">Login</a>
+        </div>
+
+    </nav>
+
+    <h2>Welcome to ShopEase!</h2>
+    <p>Your one-stop destination for all shopping needs.</p>
+
+    <h1>Vinit Kumar_2026B15410264</h1>
+
+</body>
+</html>
